@@ -3150,16 +3150,16 @@
         },
         {
             "name": "saloonphp/saloon",
-            "version": "v4.5.0",
+            "version": "v4.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/saloonphp/saloon.git",
-                "reference": "2f45e526f9d1d10a138f864492b074b046d2e52e"
+                "reference": "18b1103ebf30a2bb325ed31ce72f04b3865c1df9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/saloonphp/saloon/zipball/2f45e526f9d1d10a138f864492b074b046d2e52e",
-                "reference": "2f45e526f9d1d10a138f864492b074b046d2e52e",
+                "url": "https://api.github.com/repos/saloonphp/saloon/zipball/18b1103ebf30a2bb325ed31ce72f04b3865c1df9",
+                "reference": "18b1103ebf30a2bb325ed31ce72f04b3865c1df9",
                 "shasum": ""
             },
             "require": {
@@ -3220,7 +3220,7 @@
             ],
             "support": {
                 "issues": "https://github.com/saloonphp/saloon/issues",
-                "source": "https://github.com/saloonphp/saloon/tree/v4.5.0"
+                "source": "https://github.com/saloonphp/saloon/tree/v4.5.3"
             },
             "funding": [
                 {
@@ -3228,7 +3228,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-03T14:00:29+00:00"
+            "time": "2026-12-02T21:51:10+00:00"
         },
         {
             "name": "symfony/clock",
