@@ -17,7 +17,19 @@ export default defineConfig({
         // ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
         [
             'script',
-            { defer: '', 'data-domain': 'waha.njoguamos.me.ke', src: 'https://stats.njoguamos.me.ke/js/script.js' }
+            {
+                defer: '',
+                src: 'https://m.njoguamos.me.ke/script.js',
+                'data-website-id': '803878a6-5816-4fbd-92ed-01ba5e0674d8'
+            }
+        ],
+        [
+            'script',
+            {
+                defer: '',
+                src: 'https://m.njoguamos.me.ke/recorder.js',
+                'data-website-id': '803878a6-5816-4fbd-92ed-01ba5e0674d8'
+            }
         ],
     ],
     themeConfig: {
